@@ -1,15 +1,32 @@
-# Python
+# =========================
+# Python / Backend
+# =========================
 __pycache__/
 *.pyc
-venv/
+*.pyo
+*.pyd
+*.sqlite3
 .env
+venv/
 
-# React / Node
-node_modules/
-build/
+# =========================
+# FastAPI logs
+# =========================
+*.log
 
+# =========================
+# React / Frontend
+# =========================
+frontend/node_modules/
+frontend/build/
+
+# =========================
 # VS Code
+# =========================
 .vscode/
 
-# OS
+# =========================
+# OS files
+# =========================
 .DS_Store
+Thumbs.db
